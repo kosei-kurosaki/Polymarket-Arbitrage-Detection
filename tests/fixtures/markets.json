@@ -1,0 +1,76 @@
+{
+  "markets": [
+    {
+      "id": "mkt-001",
+      "question": "Will Candidate A win the 2024 US Presidential Election?",
+      "yes_price": 55.0,
+      "no_price": 45.0,
+      "volume": 1500000.0,
+      "condition_id": "cond-001",
+      "end_date": "2024-11-05",
+      "active": true
+    },
+    {
+      "id": "mkt-002",
+      "question": "Will Candidate A win the 2024 Democratic Primary?",
+      "yes_price": 40.0,
+      "no_price": 60.0,
+      "volume": 800000.0,
+      "condition_id": "cond-002",
+      "end_date": "2024-03-05",
+      "active": true
+    },
+    {
+      "id": "mkt-003",
+      "question": "Will Candidate B win the 2024 US Presidential Election?",
+      "yes_price": 48.0,
+      "no_price": 52.0,
+      "volume": 1200000.0,
+      "condition_id": "cond-003",
+      "end_date": "2024-11-05",
+      "active": true
+    },
+    {
+      "id": "mkt-004",
+      "question": "Will a Republican win the 2024 US Presidential Election?",
+      "yes_price": 52.0,
+      "no_price": 48.0,
+      "volume": 2000000.0,
+      "condition_id": "cond-004",
+      "end_date": "2024-11-05",
+      "active": true
+    },
+    {
+      "id": "mkt-005",
+      "question": "Will the Fed cut rates in Q1 2025?",
+      "yes_price": 30.0,
+      "no_price": 70.0,
+      "volume": 500000.0,
+      "condition_id": "cond-005",
+      "end_date": "2025-03-31",
+      "active": true
+    }
+  ],
+  "order_books": {
+    "mkt-001": {
+      "bids": [{"price": 54.5, "size": 1000}, {"price": 54.0, "size": 2000}],
+      "asks": [{"price": 55.5, "size": 800},  {"price": 56.0, "size": 1500}]
+    },
+    "mkt-002": {
+      "bids": [{"price": 39.5, "size": 500},  {"price": 39.0, "size": 1000}],
+      "asks": [{"price": 40.5, "size": 400},  {"price": 41.0, "size": 800}]
+    },
+    "mkt-003": {
+      "bids": [{"price": 47.5, "size": 900},  {"price": 47.0, "size": 1800}],
+      "asks": [{"price": 48.5, "size": 700},  {"price": 49.0, "size": 1200}]
+    },
+    "mkt-004": {
+      "bids": [{"price": 51.5, "size": 1200}, {"price": 51.0, "size": 2400}],
+      "asks": [{"price": 52.5, "size": 1000}, {"price": 53.0, "size": 1800}]
+    },
+    "mkt-005": {
+      "bids": [{"price": 29.5, "size": 300},  {"price": 29.0, "size": 600}],
+      "asks": [{"price": 30.5, "size": 250},  {"price": 31.0, "size": 500}]
+    }
+  }
+}

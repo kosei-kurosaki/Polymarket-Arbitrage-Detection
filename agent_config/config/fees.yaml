@@ -1,0 +1,3 @@
+taker_fee: 0.02   # 2% taker fee
+maker_fee: 0.00   # 0% maker fee
+gas_buffer: 0.001 # 0.1% buffer for gas/network costs

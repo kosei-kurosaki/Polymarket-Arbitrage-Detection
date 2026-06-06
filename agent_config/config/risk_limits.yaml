@@ -1,0 +1,6 @@
+max_position_usd: 500.0       # max per-trade size
+max_total_exposure_usd: 2000.0 # max open exposure
+max_loss_usd: 200.0            # daily loss limit — triggers kill switch
+min_confidence: 0.7            # minimum relation confidence to trade
+min_net_profit_usd: 3.0        # minimum net profit to pass gate
+kelly_fraction: 0.25           # fractional Kelly multiplier
